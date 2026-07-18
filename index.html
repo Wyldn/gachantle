@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gachantle — Run the daily gacha gauntlet</title>
+<meta name="description" content="Gachantle: a daily back-to-back gauntlet of gacha game puzzles. One timer, eight mini-games, every player gets the same run.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎰</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="tb-left">
+    <span class="tb-label">Next run in</span>
+    <span id="countdown" class="tb-count">--:--</span>
+  </div>
+  <div class="tb-logo" id="logoSmall">Gachantle</div>
+  <div class="tb-right">
+    <button id="btnHelp" class="iconbtn" title="How to play">?</button>
+  </div>
+</header>
+
+<main id="screen"></main>
+
+<footer>
+  <button class="linkish" id="footHelp">How to Play</button>
+  <button class="linkish" id="footPractice">Practice</button>
+  <span class="foot-note">Fan-made daily puzzle. Not affiliated with any game listed. No game assets used.</span>
+</footer>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
